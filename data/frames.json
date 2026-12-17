@@ -1,0 +1,9 @@
+[
+ {"ts": "09:00:01", "app": "Slack", "url": null, "text": "Hey Dana, the staging key is sk-live_9f8a7b6c5d4e3f2a1b0c, ping me at dana.k@acme.io or +1 415-555-0182"},
+ {"ts": "09:00:06", "app": "Chrome", "url": "https://shop.example.com/checkout", "text": "Card 4111 1111 1111 1111  exp 08/29  Order 1234 5678 9012 3456"},
+ {"ts": "09:00:11", "app": "1Password", "url": null, "text": "github.com  password: hunter2-correct-horse"},
+ {"ts": "09:00:16", "app": "Chrome", "url": "https://www.mybank.com/accounts", "text": "Checking ****4471 balance 12,804.11"},
+ {"ts": "09:00:21", "app": "Messages", "url": null, "text": "482913 is your verification code. Don't share it."},
+ {"ts": "09:00:26", "app": "VS Code", "url": null, "text": "def total(items): return sum(i.price for i in items)  # TODO ship v2 by Friday"},
+ {"ts": "09:00:31", "app": "Mail", "url": null, "text": "Please pay invoice to IBAN DE89 3704 0044 0532 0130 00 by Friday"}
+]
